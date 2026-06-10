@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: currency.conversion.service
+conversion-rate:
+  rates:
+    - from: USD
+      to: IDR
+      rate: 16000
+    - from: IDR
+      to: USD
+      rate: 0.0000625
+    - from: SGD
+      to: IDR
+      rate: 12500
+    - from: IDR
+      to: SGD
+      rate: 0.00008
